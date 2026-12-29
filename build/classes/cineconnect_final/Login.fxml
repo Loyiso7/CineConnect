@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.layout.VBox?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane id="AnchorPane" prefHeight="400.0" prefWidth="600.0" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="cineconnect_final.Controller">
+   <children>
+      <Label layoutX="238.0" layoutY="14.0" text="CineConnect" underline="true">
+         <font>
+            <Font name="Californian FB" size="24.0" />
+         </font>
+      </Label>
+      <Button layoutX="14.0" layoutY="16.0" mnemonicParsing="false" onAction="#switchToScene2" text="S" />
+      <VBox layoutX="182.0" layoutY="68.0" prefHeight="303.0" prefWidth="217.0">
+         <children>
+            <Label alignment="CENTER" text="CINEMA LOGIN">
+               <font>
+                  <Font name="System Bold" size="13.0" />
+               </font>
+            </Label>
+            <TextField fx:id="usernameField" alignment="CENTER" promptText="USERNAME" />
+            <PasswordField fx:id="passwordField" alignment="CENTER" prefHeight="34.0" prefWidth="218.0" promptText="PASSWORD" />
+            <Button fx:id="loginButton" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#handleLogin" prefHeight="30.0" prefWidth="250.0" text="LOGIN" />
+            <Button fx:id="clearButton" mnemonicParsing="false" onAction="#handleClear" prefHeight="30.0" prefWidth="224.0" text="CLEAR" />
+            <Button mnemonicParsing="false" onAction="#goToSignUp" prefHeight="26.0" prefWidth="222.0" text="Sign In" />
+            <Label fx:id="messageLabel" alignment="CENTER" contentDisplay="CENTER" />
+         </children>
+      </VBox>
+   </children>
+</AnchorPane>

@@ -1,0 +1,6 @@
+# Sample accounts file (dummy data only – no real credentials)
+
+Full Name: Demo User
+Email: demo@example.com
+Password: demopass
+-------------------------

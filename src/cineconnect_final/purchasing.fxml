@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.ComboBox?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.AnchorPane?>
+<?import javafx.scene.paint.Color?>
+<?import javafx.scene.paint.LinearGradient?>
+<?import javafx.scene.paint.Stop?>
+<?import javafx.scene.text.Font?>
+
+<AnchorPane prefHeight="623.0" prefWidth="800.0" style="-fx-background-color: #172028;" xmlns:fx="http://javafx.com/fxml/1" xmlns="http://javafx.com/javafx/26" fx:controller="cineconnect_final.Controller">
+   <children>
+      <Label layoutX="163.0" layoutY="63.0" style="-fx-text-fill: #F4D03F; -fx-font-weight: bold;" text="MOVIE THEATRE BOOKING SYSTEM">
+         <font>
+            <Font size="24.0" />
+         </font>
+      </Label>
+      <Label layoutX="64.0" layoutY="171.0" prefHeight="20.0" prefWidth="133.0" style="-fx-text-fill: white; -fx-font-size: 14px;" text="Customer Name :" />
+     
+      <TextField fx:id="nameField" layoutX="194.0" layoutY="168.0" />
+      <Label layoutX="55.0" layoutY="221.0" style="-fx-text-fill: white; -fx-font-size: 14px;" text="Customer Surname :" />
+      <TextField fx:id="surnameField" layoutX="195.0" layoutY="217.0" />
+      <Label layoutX="57.0" layoutY="271.0" style="-fx-text-fill: white; -fx-font-size: 14px;" text="Customer Number :" />
+      <TextField fx:id="contactField" layoutX="194.0" layoutY="267.0" />
+      <ComboBox fx:id="movieComboBox" layoutX="195.0" layoutY="319.0" prefWidth="150.0" />
+      <Label layoutX="72.0" layoutY="323.0" style="-fx-text-fill: white; -fx-font-size: 14px;" text="Select Movie :" />
+      <Label layoutX="67.0" layoutY="377.0" style="-fx-text-fill: white; -fx-font-size: 14px;" text="Number of Tickets :" />
+      <Label layoutX="81.0" layoutY="427.0" style="-fx-text-fill: white; -fx-font-size: 14px;" text="Purchase:" />
+      <TextField fx:id="numberOfTicketsField" layoutX="195.0" layoutY="373.0" />
+     <Button layoutX="195.0" layoutY="423.0" onAction="#handlePurchase" style="-fx-background-color: green; -fx-text-fill: white;" text="Purchase" />
+      <Label layoutX="108.0" layoutY="41.0" prefHeight="66.0" prefWidth="64.0" text="🎬">
+         <font>
+            <Font size="44.0" />
+         </font>
+         <textFill>
+            <LinearGradient endX="1.0" endY="1.0">
+               <stops>
+                  <Stop>
+                     <color>
+                        <Color />
+                     </color>
+                  </Stop>
+                  <Stop offset="1.0">
+                     <color>
+                        <Color red="1.0" green="1.0" blue="1.0" />
+                     </color>
+                  </Stop>
+               </stops>
+            </LinearGradient>
+         </textFill>
+      </Label>
+   </children>
+</AnchorPane>
