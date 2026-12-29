@@ -29,7 +29,7 @@ because the FXML resources are not copied onto the classpath when only one file 
 
 1. Aphiwe Makrexeni
 2. Siphenathi Nonginzi
-3. Loyiso Xalisa
+3. Loyiso Xalisa (Group Leader)
 4. Ntobeko Ndlovu
 5. Bokang Madimetja Diale
 6. Ntsako Dimpho Nonyana
@@ -42,5 +42,3 @@ because the FXML resources are not copied onto the classpath when only one file 
 ## Notes
 
 - Large trailer `.mp4` files were removed to keep the repo small.
-- `accounts.txt` contains only **dummy** data. Real credentials that were in the original project have been removed.
-- Never put real passwords on a public GitHub repository.
