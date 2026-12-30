@@ -1,7 +1,7 @@
 # CineConnect – Movie Theatre Booking System
 
 A desktop **JavaFX** application for booking movie tickets and reserving seats in a 50-seat theatre.  
-Built as a **group project**.
+Built as a **group project** at **Sol Plaatje University**.**Loyiso Xalisa** came up with the idea and led the group.
 
 ## How to run in NetBeans
 
