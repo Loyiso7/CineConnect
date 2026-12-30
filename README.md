@@ -25,20 +25,6 @@ because the FXML resources are not copied onto the classpath when only one file 
 - Prevents double booking
 - Purchase flow
 
-## Group Members
-
-1. Aphiwe Makrexeni
-2. Siphenathi Nonginzi
-3. Loyiso Xalisa (Group Leader)
-4. Ntobeko Ndlovu
-5. Bokang Madimetja Diale
-6. Ntsako Dimpho Nonyana
-7. Ashley Noko Mpherwane
-8. Nondumiso Mngomezulu
-9. Lwandile Mtshali
-10. Manabeng Mashilo
-11. Tshifhiwa Makungo
-
 ## Notes
 
 - Large trailer `.mp4` files were removed to keep the repo small.
